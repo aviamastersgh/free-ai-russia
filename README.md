@@ -17,7 +17,7 @@
 </div>
 
 <!-- updated:start -->
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/stats-dark.svg?v=202701012125"><img src="assets/badges/stats-light.svg?v=202701012125" alt="Сколько нейросетей работает в России и сколько моделей сейчас бесплатно" height="62"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/stats-dark.svg?v=202701012126"><img src="assets/badges/stats-light.svg?v=202701012126" alt="Сколько нейросетей работает в России и сколько моделей сейчас бесплатно" height="62"></picture></p>
 <!-- updated:end -->
 
 ---
