@@ -32,7 +32,9 @@ jobs:
         run: |
           git add -A data README.md assets/badges llms.txt llms-full.txt
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git -c user.name=free-ai-russia -c user.email=bot@free-ai-russia commit -q -m "update: free models and service status"
+          git config user.name free-ai-russia
+          git config user.email bot@free-ai-russia
+          git commit -q -m "update: free models and service status"
           git pull -q --rebase origin main
           git push -q
       - uses: actions/upload-pages-artifact@v5
