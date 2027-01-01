@@ -1,31 +1,48 @@
-<h1 align="center">Нейросети, которые работают в России</h1>
-
-<p align="center"><b>Бесплатные чаты и API, оплата в рублях. По каждому сервису – официальный источник.</b><br>
-Список бесплатных моделей обновляется сам каждые 6 часов.</p>
-
 <p align="center">
-  <a href="#-чаты-без-vpn-и-иностранной-карты">Чаты</a> ·
-  <a href="#-бесплатные-api">API</a> ·
-  <a href="#-chatgpt-claude-и-gemini-в-россии">ChatGPT, Claude, Gemini</a> ·
-  <a href="#-бесплатные-модели-сейчас">Бесплатные модели</a> ·
-  <a href="#-вопросы">Вопросы</a>
+<strong>🇷🇺 Русский</strong> &nbsp; · &nbsp; <a href="README.en.md">🇬🇧 English</a>
 </p>
 
+<div align="center">
+
+<img src="assets/logo/mark.svg" alt="" width="72" height="72">
+
+# 🤖 Бесплатные нейросети в России – GigaChat API, аналоги ChatGPT и Claude
+
+<sub>Чаты и API, которые официально работают в России: что бесплатно, что оплачивается рублями и чем заменить ChatGPT. По каждому сервису есть ссылка на источник.</sub>
+
+<h3><a href="#-какую-нейросеть-выбрать">✨ ВЫБРАТЬ НЕЙРОСЕТЬ</a></h3>
+<h3><a href="docs/gigachat-api.md">🔑 БЕСПЛАТНЫЙ API ДЛЯ СВОЕГО БОТА</a></h3>
+
+</div>
+
 <!-- updated:start -->
-Обновлено: 01.01.2027, 18:43 UTC.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/stats-dark.svg?v=202701011843"><img src="assets/badges/stats-light.svg?v=202701011843" alt="Сколько нейросетей работает в России и сколько моделей сейчас бесплатно" height="62"></picture></p>
 <!-- updated:end -->
 
-## 🎯 Что выбрать
+---
+
+## 🧭 Навигация
+
+<p align="center">
+<a href="#-какую-нейросеть-выбрать">Что выбрать</a> &nbsp;·&nbsp; <a href="#-нейросети-без-vpn-и-иностранной-карты">Чаты без VPN</a> &nbsp;·&nbsp; <a href="#-бесплатные-api-нейросетей">Бесплатные API</a> &nbsp;·&nbsp; <a href="#-первый-запрос-на-python">Код на Python</a><br>
+<a href="#-chatgpt-claude-и-gemini-в-россии">ChatGPT, Claude, Gemini</a> &nbsp;·&nbsp; <a href="#-какие-модели-бесплатны-сейчас">Бесплатные модели</a> &nbsp;·&nbsp; <a href="#-бесплатные-llm-api-в-мире">API в мире</a> &nbsp;·&nbsp; <a href="#-faq">FAQ</a>
+</p>
+
+---
+
+## 🎯 Какую нейросеть выбрать
 
 | Задача | Начните с этого |
 |---|---|
 | Текст, учёба, картинки | [GigaChat](https://giga.chat/) или [Алиса](https://alice.yandex.ru/) |
-| Свой бот или программа бесплатно | [GigaChat API](docs/gigachat-api.md): 365 млн токенов на год |
-| Помощь с кодом за рубли | Открытые модели в [Yandex AI Studio](https://aistudio.yandex.ru/) или [Cloud.ru](https://cloud.ru/products/evolution-foundation-models) |
+| Свой бот или программа бесплатно | [GigaChat API](docs/gigachat-api.md), 365 млн токенов на год |
+| Помощь с кодом за рубли | DeepSeek и Qwen в [Yandex AI Studio](https://aistudio.yandex.ru/) или [Cloud.ru](https://cloud.ru/products/evolution-foundation-models) |
 | Личные данные и работа без интернета | [Нейросеть на своём компьютере](docs/local.md) |
 | Нужен именно ChatGPT или Claude | [Что с ними в России](docs/chatgpt-claude-gemini.md) |
 
-## 💬 Чаты без VPN и иностранной карты
+---
+
+## 💬 Нейросети без VPN и иностранной карты
 
 <!-- chat:start -->
 | Сервис | Бесплатно | Оплата | Для чего |
@@ -36,7 +53,9 @@
 | [LM Studio](https://lmstudio.ai/) | Бесплатно, нужен свой компьютер | Не нужно | То же самое, но с обычным окном программы |
 <!-- chat:end -->
 
-## 🔑 Бесплатные API
+---
+
+## 🔑 Бесплатные API нейросетей
 
 Для своих ботов, программ и редакторов кода.
 
@@ -48,7 +67,34 @@
 | [Cloud.ru Foundation Models](https://cloud.ru/products/evolution-foundation-models) | Постоянного бесплатного объёма нет | Рубли, ночью дешевле | Большой каталог моделей, формат OpenAI |
 <!-- api:end -->
 
-Первый запрос за пять минут: [GigaChat API на Python](docs/gigachat-api.md).
+### 🐍 Первый запрос на Python
+
+```bash
+pip install gigachat
+```
+
+```python
+import os
+from gigachat import GigaChat
+
+with GigaChat(
+    credentials=os.environ["GIGACHAT_CREDENTIALS"],
+    model="GigaChat-2",
+    ca_bundle_file="Russian_Trusted_Root_CA.cer",
+) as giga:
+    answer = giga.chat.create("Придумай три названия для кофейни")
+    print(answer.messages[0].content[0].text)
+```
+
+Где взять ключ и сертификат и что делать с ошибками, написано в инструкции:
+
+<p align="center">
+<a href="docs/gigachat-api.md"><strong>Подробно: ключ, сертификат и ошибки</strong></a>
+&nbsp; · &nbsp;
+<a href="docs/local.md"><strong>Нейросеть на своём компьютере</strong></a>
+</p>
+
+---
 
 ## 🚫 ChatGPT, Claude и Gemini в России
 
@@ -64,13 +110,20 @@
 | OpenRouter | По словам Cloud.ru, с июня 2026 года не работает с российскими клиентами | [открыть](https://incrussia.ru/news/cloud-ru-otkryl-rossijskomu-biznesu-dostup-k-zarubezhnym-ii-modelyam/) |
 <!-- closed:end -->
 
-VPN меняет адрес, но не правила: аккаунт могут закрыть в любой момент. Не держите там ничего важного и не платите за год вперёд. [Подробно: чем рискуете и чем заменить](docs/chatgpt-claude-gemini.md).
+> [!WARNING]
+> VPN меняет адрес, но не правила: аккаунт могут закрыть в любой момент. Не держите там ничего важного и не платите за год вперёд.
 
-Если решили пользоваться через VPN, пробуйте сначала бесплатно: [Носок VPN, сутки без карты](https://aviamastersgh.github.io/vpn-free-russia/go/ai-readme/) (партнёрская ссылка) или [открытый список серверов](https://github.com/aviamastersgh/vpn-free-russia).
+<p align="center">
+<a href="docs/chatgpt-claude-gemini.md"><strong>Чем рискуете и чем заменить ChatGPT и Claude</strong></a>
+</p>
 
-## 🆓 Бесплатные модели сейчас
+Нужен VPN для других сайтов? [Носок VPN, сутки без карты](https://aviamastersgh.github.io/vpn-free-russia/go/ai-readme/) (партнёрская ссылка) или [открытый список серверов](https://github.com/aviamastersgh/vpn-free-russia).
 
-Модели с нулевой ценой в каталоге OpenRouter. Сам OpenRouter для России закрыт, но список полезен: он показывает, какие модели сейчас раздают бесплатно. Многие из них открытые, и их можно [запустить у себя](docs/local.md).
+---
+
+## 🆓 Какие модели бесплатны сейчас
+
+Модели с нулевой ценой в каталоге OpenRouter. Сам OpenRouter для России закрыт, но список полезен: видно, какие модели сейчас раздают бесплатно. Многие из них открытые, и их можно [запустить у себя](docs/local.md).
 
 <details>
 <summary><b>Показать модели</b></summary>
@@ -96,7 +149,9 @@ VPN меняет адрес, но не правила: аккаунт могут
 
 </details>
 
-## 🌍 Бесплатные API в мире
+---
+
+## 🌍 Бесплатные LLM API в мире
 
 Для тех, кто живёт не в России. «Не проверено» значит, что страны в условиях сервиса мы ещё не сверяли.
 
@@ -135,28 +190,43 @@ VPN меняет адрес, но не правила: аккаунт могут
 
 </details>
 
-## ❓ Вопросы
+---
+
+## ❓ FAQ
 
 **Какие нейросети работают в России без VPN?** GigaChat и Алиса, а для разработчиков – GigaChat API, Yandex AI Studio и Cloud.ru. Плюс любая открытая модель на своём компьютере.
 
-**Какая нейросеть полностью бесплатная?** GigaChat и Алиса в обычном чате. Без всяких ограничений – только своя модель на компьютере.
+**Какая нейросеть бесплатная?** GigaChat и Алиса в обычном чате. Совсем без ограничений – только своя модель на компьютере.
 
-**Какой есть бесплатный аналог ChatGPT?** Для текстов и учёбы ближе всего GigaChat и Алиса. Для кода – открытые модели DeepSeek и Qwen в Yandex AI Studio.
+**Какой есть бесплатный аналог ChatGPT на русском?** Для текстов и учёбы ближе всего GigaChat и Алиса. Для кода – открытые модели DeepSeek и Qwen в Yandex AI Studio.
+
+**Где взять бесплатный API нейросети в России?** Физлицам GigaChat даёт 365 млн токенов на 12 месяцев, Yandex AI Studio – грант 4000 ₽ новым пользователям.
 
 **А DeepSeek?** Чат у него бесплатный, API платный. Разрешена ли Россия, мы по официальным условиям пока не подтвердили, поэтому в таблицах его нет. Его открытые модели доступны в российских облаках.
 
 **Можно ли платить за ChatGPT российской картой?** Нет. Посредники берут деньги за чужой аккаунт или карту, и при блокировке вернуть их трудно.
 
-**Нашли ошибку или новый сервис?** [Напишите в Issues](https://github.com/aviamastersgh/free-ai-russia/issues) и приложите ссылку на официальную страницу.
+---
 
 ## ⚙️ Как это проверяется
 
-- Доступность в России: только по официальным страницам, ссылка на источник есть в [`data/services.json`](data/services.json).
-- Каждые 6 часов программа открывает сайты из таблиц и обновляет список бесплатных моделей. Проверка идёт с зарубежного сервера, поэтому показывает, работает ли сам сайт, а не ваш провайдер.
-- Не отвечает источник – остаются прошлые данные, и дата не обманывает.
-
-⭐ Полезно? Поставьте звезду: так список проще найти другим.
+- **Доступность в России** – только по официальным страницам. Источник каждого ответа лежит в [`data/services.json`](data/services.json).
+- **Каждые 6 часов** программа открывает сайты из таблиц и обновляет список бесплатных моделей. Проверка идёт с зарубежного сервера, поэтому показывает, работает ли сам сайт, а не ваш провайдер.
+- **Источник не ответил** – остаются прошлые данные.
 
 ---
 
-<p align="center"><a href="docs/en.md">English</a> · <a href="https://github.com/aviamastersgh/vpn-free-russia">Бесплатный VPN для России</a> · <a href="LICENSE">MIT</a></p>
+## ⭐ Сохраните список
+
+Условия у нейросетей меняются каждый месяц. Сохраните страницу, чтобы не искать заново.
+
+<p align="center">
+<a href="https://github.com/aviamastersgh/free-ai-russia"><strong>⭐ Поставить звезду</strong></a>
+&nbsp; · &nbsp;
+<a href="https://github.com/aviamastersgh/free-ai-russia/fork"><strong>Сделать Fork</strong></a>
+&nbsp; · &nbsp;
+<a href="https://github.com/aviamastersgh/free-ai-russia/issues"><strong>Сообщить об ошибке</strong></a>
+</p>
+<p align="center"><sub>Кнопка ★ Star – справа вверху страницы.</sub></p>
+
+<p align="center"><a href="https://aviamastersgh.github.io/free-ai-russia/">Сайт</a> &nbsp;·&nbsp; <a href="https://github.com/aviamastersgh/vpn-free-russia">Бесплатный VPN для России</a> &nbsp;·&nbsp; <a href="LICENSE">MIT</a></p>
