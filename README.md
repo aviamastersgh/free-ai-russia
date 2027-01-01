@@ -1,0 +1,162 @@
+<h1 align="center">Нейросети, которые работают в России</h1>
+
+<p align="center"><b>Бесплатные чаты и API, оплата в рублях. По каждому сервису – официальный источник.</b><br>
+Список бесплатных моделей обновляется сам каждые 6 часов.</p>
+
+<p align="center">
+  <a href="#-чаты-без-vpn-и-иностранной-карты">Чаты</a> ·
+  <a href="#-бесплатные-api">API</a> ·
+  <a href="#-chatgpt-claude-и-gemini-в-россии">ChatGPT, Claude, Gemini</a> ·
+  <a href="#-бесплатные-модели-сейчас">Бесплатные модели</a> ·
+  <a href="#-вопросы">Вопросы</a>
+</p>
+
+<!-- updated:start -->
+Обновлено: 01.01.2027, 18:38 UTC.
+<!-- updated:end -->
+
+## 🎯 Что выбрать
+
+| Задача | Начните с этого |
+|---|---|
+| Текст, учёба, картинки | [GigaChat](https://giga.chat/) или [Алиса](https://alice.yandex.ru/) |
+| Свой бот или программа бесплатно | [GigaChat API](docs/gigachat-api.md): 365 млн токенов на год |
+| Помощь с кодом за рубли | Открытые модели в [Yandex AI Studio](https://aistudio.yandex.ru/) или [Cloud.ru](https://cloud.ru/products/evolution-foundation-models) |
+| Личные данные и работа без интернета | [Нейросеть на своём компьютере](docs/local.md) |
+| Нужен именно ChatGPT или Claude | [Что с ними в России](docs/chatgpt-claude-gemini.md) |
+
+## 💬 Чаты без VPN и иностранной карты
+
+<!-- chat:start -->
+| Сервис | Бесплатно | Оплата | Для чего |
+|---|---|---|---|
+| [GigaChat](https://giga.chat/) | Чат бесплатный | Рубли | Тексты, учёба, картинки, ответы на русском |
+| [Алиса](https://alice.yandex.ru/) | Чат бесплатный | Рубли | Поиск с ответом, тексты, картинки |
+| [Ollama](https://ollama.com/) | Бесплатно, нужен свой компьютер | Не нужно | Данные не уходят в сеть |
+| [LM Studio](https://lmstudio.ai/) | Бесплатно, нужен свой компьютер | Не нужно | То же самое, но с обычным окном программы |
+<!-- chat:end -->
+
+## 🔑 Бесплатные API
+
+Для своих ботов, программ и редакторов кода.
+
+<!-- api:start -->
+| Сервис | Бесплатно | Оплата | Для чего |
+|---|---|---|---|
+| [GigaChat API](https://developers.sber.ru/portal/products/gigachat-api) | 365 млн токенов на 12 месяцев для физлиц, один поток | Рубли, новым клиентам через cloud.ru | Боты и свои программы без затрат |
+| [Yandex AI Studio](https://aistudio.yandex.ru/) | Грант 4000 ₽ новым пользователям | Рубли | Модели Яндекса и открытые: DeepSeek, Qwen, GLM |
+| [Cloud.ru Foundation Models](https://cloud.ru/products/evolution-foundation-models) | Постоянного бесплатного объёма нет | Рубли, ночью дешевле | Большой каталог моделей, формат OpenAI |
+<!-- api:end -->
+
+Первый запрос за пять минут: [GigaChat API на Python](docs/gigachat-api.md).
+
+## 🚫 ChatGPT, Claude и Gemini в России
+
+Эти сервисы официально не работают с Россией.
+
+<!-- closed:start -->
+| Сервис | Почему | Источник |
+|---|---|---|
+| ChatGPT и OpenAI API | России нет в списке стран. За доступ из неподдерживаемой страны аккаунт могут заблокировать | [открыть](https://help.openai.com/en/articles/5347006) |
+| Claude | России нет в списке. Правило действует и для доступа через посредников | [открыть](https://www.anthropic.com/supported-countries) |
+| Gemini и AI Studio | России нет в списке регионов | [открыть](https://ai.google.dev/gemini-api/docs/available-regions) |
+| Groq | Россия прямо названа среди закрытых регионов | [открыть](https://community.groq.com/t/what-geographic-regions-does-groqcloud-serve/833) |
+| OpenRouter | По словам Cloud.ru, с июня 2026 года не работает с российскими клиентами | [открыть](https://incrussia.ru/news/cloud-ru-otkryl-rossijskomu-biznesu-dostup-k-zarubezhnym-ii-modelyam/) |
+<!-- closed:end -->
+
+VPN меняет адрес, но не правила: аккаунт могут закрыть в любой момент. Не держите там ничего важного и не платите за год вперёд. [Подробно: чем рискуете и чем заменить](docs/chatgpt-claude-gemini.md).
+
+Если решили пользоваться через VPN, пробуйте сначала бесплатно: [Носок VPN, сутки без карты](https://aviamastersgh.github.io/vpn-free-russia/go/ai-readme/) (партнёрская ссылка) или [открытый список серверов](https://github.com/aviamastersgh/vpn-free-russia).
+
+## 🆓 Бесплатные модели сейчас
+
+Модели с нулевой ценой в каталоге OpenRouter. Сам OpenRouter для России закрыт, но список полезен: он показывает, какие модели сейчас раздают бесплатно. Многие из них открытые, и их можно [запустить у себя](docs/local.md).
+
+<details>
+<summary><b>Показать модели</b></summary>
+
+<!-- models:start -->
+Сейчас в списке 12.
+
+| Модель | Код для API | Контекст, токенов | Понимает |
+|---|---|---|---|
+| gemma-4-26b-a4b-it | `google/gemma-4-26b-a4b-it:free` | 262 тыс. | текст, картинки, видео |
+| gemma-4-31b-it | `google/gemma-4-31b-it:free` | 262 тыс. | текст, картинки, видео |
+| lfm-3-1.7b | `liquid/lfm-3-1.7b:free` | 262 тыс. | текст |
+| nemotron-3-nano-omni-30b-a3b-reasoning | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256 тыс. | текст, картинки, звук, видео |
+| nemotron-3-ultra-550b-a55b | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 млн | текст |
+| nemotron-3.5-lightning | `nvidia/nemotron-3.5-lightning:free` | 1 млн | текст |
+| nemotron-3.5-super-vl | `nvidia/nemotron-3.5-super-vl:free` | 1 млн | текст, картинки, видео |
+| particle-1 | `particle-ai/particle-1:free` | 1 млн | текст, картинки |
+| intellect-4 | `prime-intellect/intellect-4:free` | 1 млн | текст |
+| flint-v1.1 | `recursive/flint-v1.1:free` | 262 тыс. | текст |
+| toolcall | `scaledown/toolcall:free` | 1 млн | текст |
+| glm-5.3 | `z-ai/glm-5.3:free` | 1 млн | текст |
+<!-- models:end -->
+
+</details>
+
+## 🌍 Бесплатные API в мире
+
+Для тех, кто живёт не в России. «Не проверено» значит, что страны в условиях сервиса мы ещё не сверяли.
+
+<details>
+<summary><b>Показать сервисы</b></summary>
+
+<!-- world:start -->
+| Сервис | Бесплатных моделей | Адрес API | Россия |
+|---|---|---|---|
+| [Aion Labs](https://www.aionlabs.ai/app/api-keys/) | 4 | `https://api.aionlabs.ai/v1` | Не проверено |
+| [AxForge](https://console.axforge.ai/) | 4 | `https://api.axforge.ai/v1` | Не проверено |
+| [Cloudflare Workers AI](https://dash.cloudflare.com/profile/api-tokens) | 7 | `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run` | Не проверено |
+| [CLōD](https://app.clod.io) | 3 | `https://api.clod.io/v1` | Не проверено |
+| [Cohere](https://dashboard.cohere.com/api-keys) | 11 | `https://api.cohere.com/v2` | Не проверено |
+| [deRouter](https://derouter.app/app/#/keys) | 1 | `https://api.derouter.app/v1` | Не проверено |
+| [dl.new](https://dl.new/keys) | 1 | `https://api.dl.new/v1` | Не проверено |
+| [FLOPMesh](https://flopmesh.com/broker) | 4 | `https://api.flopmesh.com/v1` | Не проверено |
+| [Gonka Broker](https://app.gonkabroker.com/signup) | 4 | `https://proxy.gonkabroker.com/v1` | Не проверено |
+| [Google Gemini](https://aistudio.google.com/app/apikey) | 7 | `https://generativelanguage.googleapis.com/v1beta` | Закрыто |
+| [Groq](https://console.groq.com/keys) | 3 | `https://api.groq.com/openai/v1` | Закрыто |
+| [InferDex](https://inferdex.dev/signup) | 1 | `https://inferdex.dev/v1` | Не проверено |
+| [Inpherio](https://inpherio.co.uk/register) | 4 | `https://inpherio.co.uk/v1` | Не проверено |
+| [Kilo Code](https://app.kilo.ai/profile) | 6 | `https://api.kilo.ai/api/gateway` | Не проверено |
+| [LLM7.io](https://token.llm7.io) | 1 | `https://api.llm7.io/v1` | Не проверено |
+| [ModelScope](https://modelscope.cn/my/myaccesstoken) | 3 | `https://api-inference.modelscope.cn/v1` | Не проверено |
+| [NVIDIA NIM](https://build.nvidia.com/models) | 3 | `https://integrate.api.nvidia.com/v1` | Не проверено |
+| [OpenRouter](https://openrouter.ai/keys) | 6 | `https://openrouter.ai/api/v1` | Закрыто |
+| [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/) | 9 | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | Не проверено |
+| [Runcrate](https://www.runcrate.ai/dashboard/api-keys) | 5 | `https://api.runcrate.ai/v1` | Не проверено |
+| [SiliconFlow](https://cloud.siliconflow.cn/account/ak) | 1 | `https://api.siliconflow.cn/v1` | Не проверено |
+| [Vaaya](https://vaaya.ai/free-llm-api/key) | 5 | `https://vaaya.ai/api/llm/v1` | Не проверено |
+| [Z AI (Zhipu AI)](https://open.bigmodel.cn/usercenter/apikeys) | 3 | `https://open.bigmodel.cn/api/paas/v4` | Не проверено |
+<!-- world:end -->
+
+Данные: [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis), лицензия CC0.
+
+</details>
+
+## ❓ Вопросы
+
+**Какие нейросети работают в России без VPN?** GigaChat и Алиса, а для разработчиков – GigaChat API, Yandex AI Studio и Cloud.ru. Плюс любая открытая модель на своём компьютере.
+
+**Какая нейросеть полностью бесплатная?** GigaChat и Алиса в обычном чате. Без всяких ограничений – только своя модель на компьютере.
+
+**Какой есть бесплатный аналог ChatGPT?** Для текстов и учёбы ближе всего GigaChat и Алиса. Для кода – открытые модели DeepSeek и Qwen в Yandex AI Studio.
+
+**А DeepSeek?** Чат у него бесплатный, API платный. Разрешена ли Россия, мы по официальным условиям пока не подтвердили, поэтому в таблицах его нет. Его открытые модели доступны в российских облаках.
+
+**Можно ли платить за ChatGPT российской картой?** Нет. Посредники берут деньги за чужой аккаунт или карту, и при блокировке вернуть их трудно.
+
+**Нашли ошибку или новый сервис?** [Напишите в Issues](https://github.com/aviamastersgh/free-ai-russia/issues) и приложите ссылку на официальную страницу.
+
+## ⚙️ Как это проверяется
+
+- Доступность в России: только по официальным страницам, ссылка на источник есть в [`data/services.json`](data/services.json).
+- Каждые 6 часов программа открывает сайты из таблиц и обновляет список бесплатных моделей. Проверка идёт с зарубежного сервера, поэтому показывает, работает ли сам сайт, а не ваш провайдер.
+- Не отвечает источник – остаются прошлые данные, и дата не обманывает.
+
+⭐ Полезно? Поставьте звезду: так список проще найти другим.
+
+---
+
+<p align="center"><a href="docs/en.md">English</a> · <a href="https://github.com/aviamastersgh/vpn-free-russia">Бесплатный VPN для России</a> · <a href="LICENSE">MIT</a></p>
