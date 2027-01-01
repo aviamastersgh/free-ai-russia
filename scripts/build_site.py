@@ -21,7 +21,12 @@ MARK = (ROOT / "assets" / "logo" / "mark.svg").read_text(encoding="utf-8").strip
 DOCS = [
     ("gigachat-api/", "gigachat-api.md", "GigaChat API бесплатно: как получить ключ и сделать запрос на Python", "Как бесплатно подключить GigaChat API: 365 млн токенов на год для физлиц, где взять ключ и сертификат, пример на Python и что делать с ошибками.", "GigaChat API"),
     ("chatgpt-claude-gemini/", "chatgpt-claude-gemini.md", "ChatGPT, Claude и Gemini в России: работают ли и чем заменить", "Можно ли пользоваться ChatGPT, Claude и Gemini из России, чем рискует аккаунт с VPN и какие нейросети работают официально.", "ChatGPT и Claude"),
-    ("local/", "local.md", "Нейросеть на своём компьютере: бесплатно и без интернета", "Как запустить нейросеть на своём компьютере через LM Studio или Ollama: сколько нужно памяти и какую модель выбрать.", "На своём компьютере"),
+    ("telegram-bot/", "telegram-bot.md", "Telegram-бот с нейросетью на Python: бесплатно, готовый код", "Как сделать Telegram-бота с нейросетью на Python через бесплатный GigaChat API: ключи, готовый файл bot.py, запуск и частые ошибки.", ""),
+    ("yandex-ai-studio/", "yandex-ai-studio.md", "Yandex AI Studio: ключ API и запрос на Python", "Как получить API-ключ Yandex AI Studio и отправить первый запрос на Python через библиотеку OpenAI. Оплата в рублях.", ""),
+    ("vs-code/", "vs-code.md", "Нейросеть в VS Code бесплатно: Cline, Ollama и Yandex AI Studio", "Как подключить нейросеть к VS Code: бесплатная модель на своём компьютере через Cline и Ollama или большие модели за рубли.", ""),
+    ("prompts/", "prompts.md", "Промпты на русском: готовые запросы для учёбы, работы и кода", "Готовые промпты для нейросети на русском языке: учёба, письма, встречи, код. Шаблоны для копирования и что делать со слабым ответом.", "Промпты"),
+    ("slovar/", "slovar.md", "Словарь нейросетей: что такое токен, контекст, промпт и API", "Токен, контекст, промпт, API, температура, квантование и другие слова про нейросети. Простые объяснения в одной таблице.", ""),
+    ("local/", "local.md", "Нейросеть на своём компьютере: бесплатно и без интернета", "Как запустить нейросеть на своём компьютере через LM Studio или Ollama: сколько нужно памяти и какую модель выбрать.", "Свой компьютер"),
 ]
 CSS = """@font-face{font-family:O;font-weight:400;src:url(FONTonest-cyrillic-400-normal.woff2);unicode-range:U+0400-04FF;font-display:swap}@font-face{font-family:O;font-weight:400;src:url(FONTonest-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-20CF;font-display:swap}
 @font-face{font-family:O;font-weight:800;src:url(FONTonest-cyrillic-800-normal.woff2);unicode-range:U+0400-04FF;font-display:swap}@font-face{font-family:O;font-weight:800;src:url(FONTonest-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-20CF;font-display:swap}
@@ -32,9 +37,9 @@ h1{font-weight:800;font-size:clamp(33px,5.6vw,56px);line-height:1.06;letter-spac
 .lead{font-size:20px;color:var(--mut);max-width:38em;margin:0 0 26px}.go{display:flex;flex-wrap:wrap;gap:10px 34px;margin:0 0 10px;padding:0;list-style:none}.go a{font-weight:800;font-size:21px}
 .nums{display:flex;flex-wrap:wrap;gap:12px 40px;margin:34px 0 0;color:var(--mut);font-size:15px}.nums b{display:block;color:var(--text);font-size:27px;line-height:1.2}
 .t{overflow-x:auto;margin:0 0 18px}table{border-collapse:collapse;width:100%;font-size:16px}th{text-align:left;color:var(--mut);font-weight:400;font-size:14.500px}td,th{padding:12px 16px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{font-weight:800;min-width:9em}td code{font-size:13.500px;word-break:break-all}
-code{background:var(--soft);border-radius:6px;padding:2px 6px;font-size:.88em}pre{background:var(--soft);border-radius:12px;padding:18px;overflow-x:auto;line-height:1.5}pre code{background:none;padding:0;font-size:14.500px}
-.vpn{background:var(--soft);border-radius:16px;padding:22px 26px;margin:30px 0}.vpn p{margin:0 0 8px}.vpn a{font-weight:800;font-size:19px}article{max-width:44em}article .t{max-width:none}
-details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:800;padding:16px 0;font-size:18px}details p{margin:0 0 18px;max-width:42em}footer{border-top:1px solid var(--line);margin-top:72px;color:var(--mut);font-size:15px}footer .w{padding-top:26px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:8px 24px}@media(max-width:600px){h1{margin-top:34px}.lead{font-size:18px}}"""
+code{overflow-wrap:anywhere;background:var(--soft);border-radius:6px;padding:2px 6px;font-size:.88em}pre{background:var(--soft);border-radius:12px;padding:18px;overflow-x:auto;line-height:1.5}pre code{overflow-wrap:normal;background:none;padding:0;font-size:14.500px}
+.list{padding-left:20px}.list li{margin:8px 0}article h3 a{font-size:21px}article{max-width:44em}article .t{max-width:none}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:800;padding:16px 0;font-size:18px}details p{margin:0 0 18px;max-width:42em}footer{border-top:1px solid var(--line);margin-top:72px;color:var(--mut);font-size:15px}footer .w{padding-top:26px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:8px 24px}@media(max-width:600px){header .w{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;gap:22px}h1{margin-top:34px}.lead{font-size:18px}}"""
 
 
 def md(text, up):
@@ -47,17 +52,13 @@ def md(text, up):
 
 def page(path, title, desc, body, ld):
     up = "../" * path.count("/")
-    menu = "".join(f'<a href="{up}{p}">{E(n)}</a>' for p, *_, n in DOCS) + f'<a href="{up}free-models/">Бесплатные модели</a>'
+    menu = "".join(f'<a href="{up}{p}">{E(n)}</a>' for p, *_, n in DOCS if n)
     return f"""<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{SITE}{path}"><link rel="icon" href="{up}mark.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{SITE}{path}"><meta property="og:image" content="{SITE}og.png"><meta property="og:locale" content="ru_RU"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False).replace("</", "<\\/")}</script><style>{CSS.replace("FONT", up + "fonts/")}</style></head><body>
 <header><div class="w"><a class="logo" href="{up or './'}">{MARK}free-ai-russia</a>{menu}<a href="{GH}">GitHub</a></div></header>
 <main class="w">{body}</main>
-<footer><div class="w"><a href="{GH}">Исходные данные на GitHub</a><a href="{GH}/issues">Сообщить об ошибке</a><a href="https://aviamastersgh.github.io/vpn-free-russia/">Бесплатный VPN</a></div></footer></body></html>"""
-
-
-def vpn(text):
-    return f'<div class="vpn"><p>{text}</p><a href="{VPN}" rel="noopener sponsored">Носок VPN, сутки бесплатно</a> <small>партнёрская ссылка</small></div>'
+<footer><div class="w"><a href="{GH}">Исходные данные на GitHub</a><a href="{GH}/issues">Сообщить об ошибке</a><a href="https://aviamastersgh.github.io/vpn-free-russia/">Бесплатный VPN</a><a href="https://github.com/aviamastersgh/awesome-free-llm-apis-ru">Бесплатные LLM API</a><span>Ссылка на стабильный VPN партнёрская</span></div></footer></body></html>"""
 
 
 def write(path, text):
@@ -80,16 +81,16 @@ def main():
     plain = lambda x: re.sub(r"[`*]|\[([^\]]+)\]\([^)]+\)", lambda m: m[1] or "", x)
     day = f"{st[8:10]}.{st[5:7]}.{st[:4]}" if st else ""
     body = f"""<h1>Нейросети, которые работают в России</h1><p class="lead">Бесплатные чаты и API без VPN и иностранной карты. По каждому сервису есть официальный источник.</p>
-<ul class="go"><li><a href="#chats">Выбрать нейросеть</a></li><li><a href="gigachat-api/">Бесплатный API для своего бота</a></li></ul>
+<ul class="go"><li><a href="#chats">Выбрать нейросеть</a></li><li><a href="gigachat-api/">Бесплатный API для своего бота</a></li><li><a href="{VPN}" rel="noopener sponsored">Нужен стабильный VPN для YouTube и зарубежных сайтов?</a></li></ul>
 <div class="nums"><div><b>{sum(x["ru"] != "no" for x in s)}</b>работают в России</div><div><b>{len(free)}</b>моделей сейчас бесплатно</div><div><b>{day}</b>проверено</div></div>
 <h2 id="chats">Чаты</h2>{md(t["chat"], "")}<h2 id="api">API для программ и ботов</h2>{md(t["api"], "")}<p><a href="gigachat-api/">Первый запрос к GigaChat API на Python</a></p>
-<h2 id="closed">ChatGPT, Claude и Gemini</h2><p>Официально не работают с Россией.</p>{md(t["closed"], "")}<p><a href="chatgpt-claude-gemini/">Чем рискуете и чем заменить</a></p>{vpn("Нужен VPN для других сайтов? Аккаунт ChatGPT или Claude от блокировки он не защитит.")}
+<h2 id="guides">Инструкции</h2><ul class="list">{"".join(f"<li><a href={chr(34)}{d[0]}{chr(34)}>{E(d[2].split(chr(58))[0])}</a></li>" for d in DOCS)}</ul><p><a href="free-models/">Какие модели сейчас раздают бесплатно</a></p><h2 id="closed">ChatGPT, Claude и Gemini</h2><p>Официально не работают с Россией.</p>{md(t["closed"], "")}<p><a href="chatgpt-claude-gemini/">Чем рискуете и чем заменить</a></p>
 <h2 id="faq">Вопросы</h2>{"".join(f"<details><summary>{E(q)}</summary>{md(a, '')}</details>" for q, a in faq)}"""
     ld = [{"@type": "WebSite", "name": "free-ai-russia", "url": SITE, "inLanguage": "ru"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in faq]}]
     write("", page("", "Бесплатные нейросети в России без VPN: чаты и API", "Какие нейросети официально работают в России: GigaChat, Алиса, Yandex AI Studio. Что бесплатно, что за рубли и чем заменить ChatGPT и Claude.", body, ld))
     crumbs = lambda path, n: {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": SITE}, {"@type": "ListItem", "position": 2, "name": n, "item": SITE + path}]}
     for path, src, title, desc, name in DOCS:
-        write(path, page(path, title, desc, f'<article>{md((ROOT / "docs" / src).read_text(encoding="utf-8"), "../")}</article>', [{"@type": "TechArticle", "headline": title, "description": desc, "url": SITE + path, "inLanguage": "ru"}, crumbs(path, name)]))
+        write(path, page(path, title, desc, f'<article>{md((ROOT / "docs" / src).read_text(encoding="utf-8"), "../")}</article>', [{"@type": "TechArticle", "headline": title, "description": desc, "url": SITE + path, "inLanguage": "ru"}, crumbs(path, name or title.split(":")[0])]))
     path = "free-models/"
     body = f"""<h1>Бесплатные модели и API нейросетей</h1><p class="lead">Список обновляется сам каждые 6 часов. Проверено {day}.</p><h2>Модели с нулевой ценой</h2><p>Из каталога OpenRouter. Для России он закрыт, но многие из этих моделей открытые: их можно <a href="../local/">запустить у себя</a>.</p>{md(t["models"], "../")}
 <h2>Бесплатные API в мире</h2><p>Для тех, кто живёт не в России. Данные: <a href="https://github.com/mnfst/awesome-free-llm-apis">awesome-free-llm-apis</a>, лицензия CC0.</p>{md(t["world"], "../")}"""
