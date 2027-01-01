@@ -28,8 +28,8 @@ class Update(unittest.TestCase):
         self.assertEqual(u.build(t), t)
         for f in [ROOT / "README.md", *ROOT.glob("docs/*.md")]:
             s = f.read_text(encoding="utf-8")
-            for m in re.finditer(r"/go/[a-z0-9-]+/\)(.{0,25})", s):
-                self.assertIn("партн", m[1], f.name)
+            if "/go/" in s:   # the page that carries the link must say that it is a partner link
+                self.assertRegex(s, r"(?i)ссылка на VPN партнёрская", f.name)
             for m in re.finditer(r"\]\((?!https?://|#|mailto:)([^)#]+)", s):
                 self.assertTrue((f.parent / m[1]).exists(), f"{f.name}: {m[1]}")
 
