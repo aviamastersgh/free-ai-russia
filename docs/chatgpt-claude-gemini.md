@@ -1,3 +1,4 @@
+<!-- page: title=ChatGPT, Claude и Gemini в России: работают ли и чем заменить | desc=Можно ли пользоваться ChatGPT, Claude и Gemini из России, чем рискует аккаунт с VPN и какие нейросети работают официально. | short=ChatGPT, Claude и Gemini | group=Полезно знать | n=10 | date=2027-01-01 | vpn=no -->
 # ChatGPT, Claude и Gemini в России: что можно и чем заменить
 
 Коротко: официально нельзя. OpenAI, Anthropic и Google не включили Россию в списки поддерживаемых стран.

@@ -26,33 +26,57 @@
 
 <p align="center">
 <a href="#-с-чего-начать">С чего начать</a> &nbsp;·&nbsp; <a href="#-инструкции">Инструкции</a> &nbsp;·&nbsp; <a href="#-какую-нейросеть-выбрать">Что выбрать</a> &nbsp;·&nbsp; <a href="#-нейросети-без-vpn-и-иностранной-карты">Чаты без VPN</a> &nbsp;·&nbsp; <a href="#-бесплатные-api-нейросетей">Бесплатные API</a> &nbsp;·&nbsp; <a href="#-первый-запрос-на-python">Код на Python</a><br>
-<a href="#-chatgpt-claude-и-gemini-в-россии">ChatGPT, Claude, Gemini</a> &nbsp;·&nbsp; <a href="#-какие-модели-бесплатны-сейчас">Бесплатные модели</a> &nbsp;·&nbsp; <a href="#-бесплатные-llm-api-в-мире">API в мире</a> &nbsp;·&nbsp; <a href="#-faq">FAQ</a>
+<a href="#-chatgpt-claude-и-gemini-в-россии">ChatGPT, Claude, Gemini</a> &nbsp;·&nbsp; <a href="#-какие-модели-бесплатны-сейчас">Бесплатные модели</a> &nbsp;·&nbsp; <a href="#-бесплатные-llm-api-в-мире">API в мире</a> &nbsp;·&nbsp; <a href="#-faq">FAQ</a> &nbsp;·&nbsp; <a href="#-другие-наши-проекты">Другие проекты</a>
 </p>
 
 ---
 
 ## 🚀 С чего начать
 
-**Просто спросить или написать текст.** Откройте [GigaChat](https://giga.chat/) или [Алису](https://alice.yandex.ru/) и возьмите [готовый запрос](docs/prompts.md).
+**Шаг 1. Откройте чат.** [GigaChat](https://giga.chat/) или [Алиса](https://alice.yandex.ru/). Не знаете, какую взять, – [сравните за 15 минут](docs/sravnenie.md).
 
-**Сделать своего бота.** Получите [бесплатный ключ GigaChat](docs/gigachat-api.md) и скопируйте [готовый код бота](docs/telegram-bot.md).
+**Шаг 2. Скопируйте запрос.** Готовые есть для [учёбы](docs/uchyoba.md), [работы](docs/rabota.md), [картинок](docs/kartinki.md) и [презентаций](docs/prezentaciya.md).
 
-**Писать код с помощником.** Подключите нейросеть к [VS Code](docs/vs-code.md): бесплатно на своём компьютере или за рубли.
+**Шаг 3. Уточните ответ.** Первый вариант редко бывает лучшим. [Как вести разговор](docs/pervyy-razgovor.md).
 
-**Работать без интернета.** Поставьте [LM Studio или Ollama](docs/local.md), модель останется у вас навсегда.
+Хотите свою программу? Возьмите [бесплатный ключ GigaChat](docs/gigachat-api.md) и [готовый код бота](docs/telegram-bot.md).
 
 ---
 
 ## 📚 Инструкции
 
+### Для обычных задач
+
+| Инструкция | Что получится |
+|---|---|
+| [Первый разговор](docs/pervyy-razgovor.md) | Полезный ответ за 10 минут |
+| [Учёба](docs/uchyoba.md) | Конспект, карточки, разбор ошибок |
+| [Работа](docs/rabota.md) | Письма, итоги встреч, формулы Excel |
+| [Готовые промпты](docs/prompts.md) | Шаблоны для копирования |
+| [Картинки](docs/kartinki.md) | Описание, по которому получается с первого раза |
+| [Презентация](docs/prezentaciya.md) | Слайды и текст выступления |
+
+### Для разработчиков
+
 | Инструкция | Что получится |
 |---|---|
 | [GigaChat API](docs/gigachat-api.md) | Бесплатный ключ и первый ответ на Python |
-| [Telegram-бот с нейросетью](docs/telegram-bot.md) | Рабочий бот, один файл |
-| [Yandex AI Studio](docs/yandex-ai-studio.md) | Большие модели за рубли в своей программе |
+| [Telegram-бот](docs/telegram-bot.md) | Рабочий бот, один файл |
+| [Ответы по своим документам](docs/gigachat-dokumenty.md) | RAG на Python без базы данных |
+| [Ответ в JSON](docs/json.md) | Данные, которые не ломают программу |
+| [LangChain](docs/langchain.md) | Модель вызывает вашу функцию |
+| [Yandex AI Studio](docs/yandex-ai-studio.md) | Модели Яндекса и открытые модели за рубли |
+| [Cloud.ru](docs/cloud-ru.md) | Каталог открытых моделей за рубли |
 | [Нейросеть в VS Code](docs/vs-code.md) | Помощник, который правит код в проекте |
-| [Нейросеть на своём компьютере](docs/local.md) | Чат без интернета и без лимитов |
-| [Готовые запросы](docs/prompts.md) | Шаблоны для учёбы, работы и кода |
+
+### На своём компьютере и для безопасности
+
+| Инструкция | Что получится |
+|---|---|
+| [LM Studio и Ollama](docs/local.md) | Чат без интернета и без лимитов |
+| [Расшифровка аудио](docs/rasshifrovka.md) | Текст лекции или встречи бесплатно |
+| [Как проверить ответ](docs/proverka-otvetov.md) | Найдёте выдумку за две минуты |
+| [Что нельзя отправлять](docs/bezopasnost.md) | Личные данные и ключи останутся у вас |
 | [ChatGPT, Claude и Gemini в России](docs/chatgpt-claude-gemini.md) | Чем рискуете и чем заменить |
 | [Словарь](docs/slovar.md) | Токен, контекст и API простыми словами |
 
@@ -236,6 +260,16 @@ with GigaChat(
 
 **Какую нейросеть можно поставить на слабый компьютер?** На 8 ГБ памяти хватит модели на 1–4 млрд параметров: она справится с короткими текстами и переводом. [Таблица по памяти](docs/local.md).
 
+**Чем отличаются GigaChat и Алиса?** GigaChat удобнее для текстов, учёбы и картинок, у него есть бесплатный API. Алиса сильнее там, где нужен свежий поиск. [Сравнение и тест](docs/sravnenie.md).
+
+**Может ли нейросеть сделать презентацию?** Да, GigaChat создаёт слайды прямо в чате. Сначала попросите план и впишите свои цифры. [По шагам](docs/prezentaciya.md).
+
+**Как бесплатно перевести аудио в текст?** Поставьте открытую модель Whisper на свой компьютер: лимита по минутам нет, запись никуда не уходит. [Команды](docs/rasshifrovka.md).
+
+**Почему нейросеть придумывает факты?** Она подбирает правдоподобный текст, а не ищет правду. Даты, законы и цифры проверяйте по источнику. [Как проверить](docs/proverka-otvetov.md).
+
+**Как сделать чат по своим документам?** Разбить текст на куски, найти подходящие и отдать их модели вместе с вопросом. Это называется RAG, [код в одном файле](docs/gigachat-dokumenty.md).
+
 **Безопасно ли отправлять документы?** В облачный чат не вставляйте паспортные данные, пароли и чужие документы. Для них подойдёт модель на своём компьютере.
 
 ---
@@ -245,6 +279,34 @@ with GigaChat(
 - **Доступность в России** – только по официальным страницам. Источник каждого ответа лежит в [`data/services.json`](data/services.json).
 - **Каждые 6 часов** программа открывает сайты из таблиц и обновляет список бесплатных моделей. Проверка идёт с зарубежного сервера, поэтому показывает, работает ли сам сайт, а не ваш провайдер.
 - **Источник не ответил** – остаются прошлые данные.
+
+---
+
+<!-- network:start -->
+## 🤝 Партнёры
+
+Если оплатите по этой ссылке, проект получит процент. Цена для вас не меняется.
+
+| Партнёр | Что предлагает |
+|---|---|
+| [Носок VPN](https://aviamastersgh.github.io/vpn-free-russia/go/ai-partner/) | Платный VPN в Telegram: до 10 устройств, трафик без ограничений, отдельные режимы для YouTube и мобильного интернета |
+
+---
+
+## 🔗 Другие наши проекты
+
+| Проект | Что внутри |
+|---|---|
+| [Бесплатный VPN для России](https://github.com/aviamastersgh/vpn-free-russia) | Подписка с проверкой серверов каждые 2 часа и инструкции для любых устройств |
+| [Прокси для Telegram](https://github.com/aviamastersgh/mtproto-free-russia) | MTProto с подключением в одно нажатие, обновление каждые 2 часа |
+| [Бесплатные LLM API](https://github.com/aviamastersgh/awesome-free-llm-apis-ru) | Где дают бесплатный ключ: модели, лимиты, адреса и примеры кода |
+| [VPN без лишних слов](https://github.com/aviamastersgh/vpn-articles) | Короткие разборы: почему VPN отваливается и что проверить |
+| [VLESS и Reality](https://github.com/aviamastersgh/vless-russia) | Как устроена ссылка vless://, какие программы подходят, ошибки и свой сервер |
+| [Конфиги по протоколам](https://github.com/aviamastersgh/vpn-configs-russia) | Отдельные файлы VLESS, Trojan, Shadowsocks, VMess и Hysteria2 |
+| [VPN с нуля за 7 шагов](https://github.com/aviamastersgh/vpn-guides-russia) | Курс для новичка: от выбора программы до раздельного трафика |
+| [Проверка VPN-подписки](https://github.com/aviamastersgh/vpn-tools-russia) | Программа на Python: какие серверы из подписки отвечают с вашего компьютера |
+| [Свой прокси для Telegram](https://github.com/aviamastersgh/telegram-proxy-russia) | MTProto и SOCKS5 на своём сервере через Docker |
+<!-- network:end -->
 
 ---
 
@@ -263,4 +325,4 @@ with GigaChat(
 
 <p align="center"><sub>Ссылка на VPN партнёрская: проект получает процент, если вы оплатите.</sub></p>
 
-<p align="center"><a href="https://aviamastersgh.github.io/free-ai-russia/">Сайт</a> &nbsp;·&nbsp; <a href="https://github.com/aviamastersgh/awesome-free-llm-apis-ru">Бесплатные LLM API на русском</a> &nbsp;·&nbsp; <a href="https://github.com/aviamastersgh/vpn-free-russia">Бесплатный VPN для России</a> &nbsp;·&nbsp; <a href="LICENSE">MIT</a></p>
+<p align="center"><a href="https://aviamastersgh.github.io/free-ai-russia/">Сайт</a> &nbsp;·&nbsp; <a href="https://github.com/aviamastersgh/awesome-free-llm-apis-ru">Бесплатные LLM API на русском</a> &nbsp;·&nbsp; <a href="https://github.com/aviamastersgh/vpn-free-russia">Бесплатный VPN для России</a> &nbsp;·&nbsp; <a href="CONTRIBUTING.md">Как помочь</a> &nbsp;·&nbsp; <a href="LICENSE">MIT</a></p>

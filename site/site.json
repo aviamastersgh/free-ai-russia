@@ -1,0 +1,46 @@
+{
+ "code": "ai",
+ "brand": "Нейросети в России",
+ "accent": "#0a7d58",
+ "accent_dark": "#4cd3a4",
+ "menu": [
+  [
+   "Чаты",
+   "#chats"
+  ],
+  [
+   "API",
+   "#api"
+  ],
+  [
+   "Инструкции",
+   "#guides"
+  ],
+  [
+   "Бесплатные модели",
+   "free-models/"
+  ],
+  [
+   "Вопросы",
+   "#faq"
+  ]
+ ],
+ "groups": [
+  "Для обычных задач",
+  "Для разработчиков",
+  "На своём компьютере",
+  "Полезно знать"
+ ],
+ "vpn": {
+  "title": "YouTube и зарубежные сайты тормозят?",
+  "text": "Носок VPN подключается через Telegram: до 10 устройств, трафик без ограничений, отдельный режим для YouTube.",
+  "button": "Подобрать VPN"
+ },
+ "footer": "Независимый список нейросетей, которые работают в России. По каждому сервису есть официальный источник.",
+ "repo": "free-ai-russia",
+ "goatcounter": "free-vpn-configs-for-russia",
+ "indexnow": "d92d946c99e99542e4ed87b59ad78ca5",
+ "verify": {
+  "google-site-verification": "BcbeMKVr0sIPWPD_ejDaDw7U6Yxz70i7dJWB1UbzQeY"
+ }
+}
