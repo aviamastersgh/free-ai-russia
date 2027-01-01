@@ -16,7 +16,7 @@ from pathlib import Path
 import markdown
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(Path(__file__).parent))
 import home  # noqa: E402
 
 CFG = json.loads((ROOT / "site" / "site.json").read_text(encoding="utf-8"))
