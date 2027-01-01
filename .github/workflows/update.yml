@@ -1,0 +1,34 @@
+name: Update
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  push:
+    branches: [main]
+    paths: ['scripts/**', 'data/services.json', 'README.md', 'docs/**', 'tests/**', '.github/workflows/update.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/update.py
+      - run: python3 -m unittest discover -s tests
+      - name: Save
+        run: |
+          git add -A data README.md
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git -c user.name=free-ai-russia -c user.email=bot@free-ai-russia commit -q -m "update: free models and service status"
+          git pull -q --rebase origin main
+          git push -q
