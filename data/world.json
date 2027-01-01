@@ -1,0 +1,140 @@
+[
+ {
+  "name": "Aion Labs",
+  "url": "https://www.aionlabs.ai/app/api-keys/",
+  "api": "https://api.aionlabs.ai/v1",
+  "models": 4
+ },
+ {
+  "name": "AxForge",
+  "url": "https://console.axforge.ai/",
+  "api": "https://api.axforge.ai/v1",
+  "models": 4
+ },
+ {
+  "name": "Cloudflare Workers AI",
+  "url": "https://dash.cloudflare.com/profile/api-tokens",
+  "api": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run",
+  "models": 7
+ },
+ {
+  "name": "CLōD",
+  "url": "https://app.clod.io",
+  "api": "https://api.clod.io/v1",
+  "models": 3
+ },
+ {
+  "name": "Cohere",
+  "url": "https://dashboard.cohere.com/api-keys",
+  "api": "https://api.cohere.com/v2",
+  "models": 11
+ },
+ {
+  "name": "deRouter",
+  "url": "https://derouter.app/app/#/keys",
+  "api": "https://api.derouter.app/v1",
+  "models": 1
+ },
+ {
+  "name": "dl.new",
+  "url": "https://dl.new/keys",
+  "api": "https://api.dl.new/v1",
+  "models": 1
+ },
+ {
+  "name": "FLOPMesh",
+  "url": "https://flopmesh.com/broker",
+  "api": "https://api.flopmesh.com/v1",
+  "models": 4
+ },
+ {
+  "name": "Gonka Broker",
+  "url": "https://app.gonkabroker.com/signup",
+  "api": "https://proxy.gonkabroker.com/v1",
+  "models": 4
+ },
+ {
+  "name": "Google Gemini",
+  "url": "https://aistudio.google.com/app/apikey",
+  "api": "https://generativelanguage.googleapis.com/v1beta",
+  "models": 7
+ },
+ {
+  "name": "Groq",
+  "url": "https://console.groq.com/keys",
+  "api": "https://api.groq.com/openai/v1",
+  "models": 3
+ },
+ {
+  "name": "InferDex",
+  "url": "https://inferdex.dev/signup",
+  "api": "https://inferdex.dev/v1",
+  "models": 1
+ },
+ {
+  "name": "Inpherio",
+  "url": "https://inpherio.co.uk/register",
+  "api": "https://inpherio.co.uk/v1",
+  "models": 4
+ },
+ {
+  "name": "Kilo Code",
+  "url": "https://app.kilo.ai/profile",
+  "api": "https://api.kilo.ai/api/gateway",
+  "models": 6
+ },
+ {
+  "name": "LLM7.io",
+  "url": "https://token.llm7.io",
+  "api": "https://api.llm7.io/v1",
+  "models": 1
+ },
+ {
+  "name": "ModelScope",
+  "url": "https://modelscope.cn/my/myaccesstoken",
+  "api": "https://api-inference.modelscope.cn/v1",
+  "models": 3
+ },
+ {
+  "name": "NVIDIA NIM",
+  "url": "https://build.nvidia.com/models",
+  "api": "https://integrate.api.nvidia.com/v1",
+  "models": 3
+ },
+ {
+  "name": "OpenRouter",
+  "url": "https://openrouter.ai/keys",
+  "api": "https://openrouter.ai/api/v1",
+  "models": 6
+ },
+ {
+  "name": "OVHcloud AI Endpoints",
+  "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+  "api": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+  "models": 9
+ },
+ {
+  "name": "Runcrate",
+  "url": "https://www.runcrate.ai/dashboard/api-keys",
+  "api": "https://api.runcrate.ai/v1",
+  "models": 5
+ },
+ {
+  "name": "SiliconFlow",
+  "url": "https://cloud.siliconflow.cn/account/ak",
+  "api": "https://api.siliconflow.cn/v1",
+  "models": 1
+ },
+ {
+  "name": "Vaaya",
+  "url": "https://vaaya.ai/free-llm-api/key",
+  "api": "https://vaaya.ai/api/llm/v1",
+  "models": 5
+ },
+ {
+  "name": "Z AI (Zhipu AI)",
+  "url": "https://open.bigmodel.cn/usercenter/apikeys",
+  "api": "https://open.bigmodel.cn/api/paas/v4",
+  "models": 3
+ }
+]

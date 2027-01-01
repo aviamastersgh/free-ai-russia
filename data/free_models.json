@@ -1,0 +1,108 @@
+[
+ {
+  "id": "google/gemma-4-26b-a4b-it:free",
+  "name": "gemma-4-26b-a4b-it",
+  "context": 262144,
+  "input": [
+   "image",
+   "text",
+   "video"
+  ]
+ },
+ {
+  "id": "google/gemma-4-31b-it:free",
+  "name": "gemma-4-31b-it",
+  "context": 262144,
+  "input": [
+   "image",
+   "text",
+   "video"
+  ]
+ },
+ {
+  "id": "liquid/lfm-3-1.7b:free",
+  "name": "lfm-3-1.7b",
+  "context": 262144,
+  "input": [
+   "text"
+  ]
+ },
+ {
+  "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "name": "nemotron-3-nano-omni-30b-a3b-reasoning",
+  "context": 256000,
+  "input": [
+   "audio",
+   "image",
+   "text",
+   "video"
+  ]
+ },
+ {
+  "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "name": "nemotron-3-ultra-550b-a55b",
+  "context": 1000000,
+  "input": [
+   "text"
+  ]
+ },
+ {
+  "id": "nvidia/nemotron-3.5-lightning:free",
+  "name": "nemotron-3.5-lightning",
+  "context": 1000000,
+  "input": [
+   "text"
+  ]
+ },
+ {
+  "id": "nvidia/nemotron-3.5-super-vl:free",
+  "name": "nemotron-3.5-super-vl",
+  "context": 1000000,
+  "input": [
+   "image",
+   "text",
+   "video"
+  ]
+ },
+ {
+  "id": "particle-ai/particle-1:free",
+  "name": "particle-1",
+  "context": 1048576,
+  "input": [
+   "image",
+   "text"
+  ]
+ },
+ {
+  "id": "prime-intellect/intellect-4:free",
+  "name": "intellect-4",
+  "context": 1048576,
+  "input": [
+   "text"
+  ]
+ },
+ {
+  "id": "recursive/flint-v1.1:free",
+  "name": "flint-v1.1",
+  "context": 262144,
+  "input": [
+   "text"
+  ]
+ },
+ {
+  "id": "scaledown/toolcall:free",
+  "name": "toolcall",
+  "context": 1000000,
+  "input": [
+   "text"
+  ]
+ },
+ {
+  "id": "z-ai/glm-5.3:free",
+  "name": "glm-5.3",
+  "context": 1048576,
+  "input": [
+   "text"
+  ]
+ }
+]

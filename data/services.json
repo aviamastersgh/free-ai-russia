@@ -1,0 +1,17 @@
+{
+ "checked": "2027-01-01",
+ "services": [
+  {"name": "GigaChat", "who": "Сбер", "url": "https://giga.chat/", "ru": "yes", "kind": "chat", "free": "Чат бесплатный", "pay": "Рубли", "good": "Тексты, учёба, картинки, ответы на русском", "source": "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs"},
+  {"name": "Алиса", "who": "Яндекс", "url": "https://alice.yandex.ru/", "ru": "yes", "kind": "chat", "free": "Чат бесплатный", "pay": "Рубли", "good": "Поиск с ответом, тексты, картинки", "source": "https://alice.yandex.ru/"},
+  {"name": "GigaChat API", "who": "Сбер", "url": "https://developers.sber.ru/portal/products/gigachat-api", "ru": "yes", "kind": "api", "free": "365 млн токенов на 12 месяцев для физлиц, один поток", "pay": "Рубли, новым клиентам через cloud.ru", "good": "Боты и свои программы без затрат", "source": "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs"},
+  {"name": "Yandex AI Studio", "who": "Яндекс", "url": "https://aistudio.yandex.ru/", "ru": "yes", "kind": "api", "free": "Грант 4000 ₽ новым пользователям", "pay": "Рубли", "good": "Модели Яндекса и открытые: DeepSeek, Qwen, GLM", "source": "https://aistudio.yandex.ru/"},
+  {"name": "Cloud.ru Foundation Models", "who": "Cloud.ru", "url": "https://cloud.ru/products/evolution-foundation-models", "ru": "yes", "kind": "api", "free": "Постоянного бесплатного объёма нет", "pay": "Рубли, ночью дешевле", "good": "Большой каталог моделей, формат OpenAI", "source": "https://kod.ru/cloud-ru-itogi-2026"},
+  {"name": "Ollama", "who": "На своём компьютере", "url": "https://ollama.com/", "ru": "local", "kind": "local", "free": "Бесплатно, нужен свой компьютер", "pay": "Не нужно", "good": "Данные не уходят в сеть", "source": "https://ollama.com/"},
+  {"name": "LM Studio", "who": "На своём компьютере", "url": "https://lmstudio.ai/", "ru": "local", "kind": "local", "free": "Бесплатно, нужен свой компьютер", "pay": "Не нужно", "good": "То же самое, но с обычным окном программы", "source": "https://lmstudio.ai/"},
+  {"name": "ChatGPT и OpenAI API", "who": "OpenAI", "url": "https://chatgpt.com/", "ru": "no", "kind": "closed", "free": "", "pay": "", "good": "", "why": "России нет в списке стран. За доступ из неподдерживаемой страны аккаунт могут заблокировать", "source": "https://help.openai.com/en/articles/5347006"},
+  {"name": "Claude", "who": "Anthropic", "url": "https://claude.ai/", "ru": "no", "kind": "closed", "free": "", "pay": "", "good": "", "why": "России нет в списке. Правило действует и для доступа через посредников", "source": "https://www.anthropic.com/supported-countries"},
+  {"name": "Gemini и AI Studio", "who": "Google", "url": "https://aistudio.google.com/", "ru": "no", "kind": "closed", "free": "", "pay": "", "good": "", "why": "России нет в списке регионов", "source": "https://ai.google.dev/gemini-api/docs/available-regions"},
+  {"name": "Groq", "who": "Groq", "url": "https://groq.com/", "ru": "no", "kind": "closed", "free": "", "pay": "", "good": "", "why": "Россия прямо названа среди закрытых регионов", "source": "https://community.groq.com/t/what-geographic-regions-does-groqcloud-serve/833"},
+  {"name": "OpenRouter", "who": "OpenRouter", "url": "https://openrouter.ai/", "ru": "no", "kind": "closed", "free": "", "pay": "", "good": "", "why": "По словам Cloud.ru, с июня 2026 года не работает с российскими клиентами", "source": "https://incrussia.ru/news/cloud-ru-otkryl-rossijskomu-biznesu-dostup-k-zarubezhnym-ii-modelyam/"}
+ ]
+}
