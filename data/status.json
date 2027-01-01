@@ -1,1 +1,17 @@
-{"updated_at": "2027-01-01T18:38Z", "answers": {}}
+{
+ "updated_at": "2027-01-01T18:43Z",
+ "answers": {
+  "GigaChat": true,
+  "Алиса": true,
+  "GigaChat API": true,
+  "Yandex AI Studio": true,
+  "Cloud.ru Foundation Models": true,
+  "Ollama": true,
+  "LM Studio": true,
+  "ChatGPT и OpenAI API": true,
+  "Claude": true,
+  "Gemini и AI Studio": true,
+  "Groq": true,
+  "OpenRouter": true
+ }
+}

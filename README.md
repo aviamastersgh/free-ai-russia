@@ -12,7 +12,7 @@
 </p>
 
 <!-- updated:start -->
-Обновлено: 01.01.2027, 18:38 UTC.
+Обновлено: 01.01.2027, 18:43 UTC.
 <!-- updated:end -->
 
 ## 🎯 Что выбрать
@@ -80,18 +80,18 @@ VPN меняет адрес, но не правила: аккаунт могут
 
 | Модель | Код для API | Контекст, токенов | Понимает |
 |---|---|---|---|
-| gemma-4-26b-a4b-it | `google/gemma-4-26b-a4b-it:free` | 262 тыс. | текст, картинки, видео |
-| gemma-4-31b-it | `google/gemma-4-31b-it:free` | 262 тыс. | текст, картинки, видео |
-| lfm-3-1.7b | `liquid/lfm-3-1.7b:free` | 262 тыс. | текст |
-| nemotron-3-nano-omni-30b-a3b-reasoning | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256 тыс. | текст, картинки, звук, видео |
-| nemotron-3-ultra-550b-a55b | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 млн | текст |
-| nemotron-3.5-lightning | `nvidia/nemotron-3.5-lightning:free` | 1 млн | текст |
-| nemotron-3.5-super-vl | `nvidia/nemotron-3.5-super-vl:free` | 1 млн | текст, картинки, видео |
-| particle-1 | `particle-ai/particle-1:free` | 1 млн | текст, картинки |
-| intellect-4 | `prime-intellect/intellect-4:free` | 1 млн | текст |
-| flint-v1.1 | `recursive/flint-v1.1:free` | 262 тыс. | текст |
-| toolcall | `scaledown/toolcall:free` | 1 млн | текст |
-| glm-5.3 | `z-ai/glm-5.3:free` | 1 млн | текст |
+| Google: Gemma 4 26B A4B | `google/gemma-4-26b-a4b-it:free` | 262 тыс. | текст, картинки, видео |
+| Google: Gemma 4 31B | `google/gemma-4-31b-it:free` | 262 тыс. | текст, картинки, видео |
+| LiquidAI: LFM3-1.7B | `liquid/lfm-3-1.7b:free` | 262 тыс. | текст |
+| NVIDIA: Nemotron 3 Nano Omni | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256 тыс. | текст, картинки, звук, видео |
+| NVIDIA: Nemotron 3 Ultra | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 млн | текст |
+| NVIDIA: Nemotron 3.5 Lightning | `nvidia/nemotron-3.5-lightning:free` | 1 млн | текст |
+| NVIDIA: Nemotron 3.5 Super VL | `nvidia/nemotron-3.5-super-vl:free` | 1 млн | текст, картинки, видео |
+| Particle AI: Particle-1 | `particle-ai/particle-1:free` | 1 млн | текст, картинки |
+| Prime Intellect: INTELLECT-4 | `prime-intellect/intellect-4:free` | 1 млн | текст |
+| Recursive: Flint 1.1 | `recursive/flint-v1.1:free` | 262 тыс. | текст |
+| ScaleDown: Toolcall | `scaledown/toolcall:free` | 1 млн | текст |
+| Z.ai: GLM 5.3 | `z-ai/glm-5.3:free` | 1 млн | текст |
 <!-- models:end -->
 
 </details>
