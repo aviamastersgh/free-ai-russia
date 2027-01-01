@@ -35,7 +35,7 @@ jobs:
           git -c user.name=free-ai-russia -c user.email=bot@free-ai-russia commit -q -m "update: free models and service status"
           git pull -q --rebase origin main
           git push -q
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
