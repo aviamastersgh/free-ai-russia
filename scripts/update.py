@@ -13,6 +13,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -107,8 +108,35 @@ def tables():
             f"| {m['name']} | `{m['id']}` | {ctx(m['context'])} | {', '.join(names[i] for i in names if i in m['input'])} |" for m in free),
         "world": "| Сервис | Бесплатных моделей | Адрес API | Россия |\n|---|---|---|---|\n" + "\n".join(
             f"| [{p['name']}]({p['url']}) | {p['models']} | `{p['api']}` | {'Закрыто' if p['name'] in CLOSED else 'Не проверено'} |" for p in load("world.json", [])),
-        "updated": "Обновлено: " + (lambda t: f"{t[8:10]}.{t[5:7]}.{t[:4]}, {t[11:16]} UTC" if t else "ещё не запускалось")(st.get("updated_at", "")) + ".",
+        "updated": (lambda v: f'<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/stats-dark.svg?v={v}"><img src="assets/badges/stats-light.svg?v={v}" alt="Сколько нейросетей работает в России и сколько моделей сейчас бесплатно" height="62"></picture></p>')(re.sub(r"\D", "", st.get("updated_at", ""))),
     }
+
+
+# ---------------------------------------------------------------- pictures
+# GitHub strips CSS from README, so the strip with numbers is an SVG file, one for each theme.
+
+THEMES = {"light": ("#f6f8fa", "#d0d7de", "#1f2328", "#59636e"), "dark": ("#161b22", "#30363d", "#e6edf3", "#9198a1")}
+FONT = "Segoe UI,Helvetica,Arial,sans-serif"
+
+
+def strip(items, theme):
+    bg, border, text, muted = THEMES[theme]
+    col, h = 190, 62
+    w = col * len(items)
+    cells = "".join((f'<line x1="{i * col}" y1="14" x2="{i * col}" y2="{h - 14}" stroke="{border}"/>' if i else "")
+                    + f'<text x="{i * col + col / 2}" y="30" text-anchor="middle" fill="{text}" font-size="17" font-weight="700">{escape(a)}</text>'
+                    + f'<text x="{i * col + col / 2}" y="48" text-anchor="middle" fill="{muted}" font-size="11.5">{escape(b)}</text>' for i, (a, b) in enumerate(items))
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(", ".join(a + " " + b for a, b in items))}" font-family="{FONT}">'
+            f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="12" fill="{bg}" stroke="{border}"/>{cells}</svg>\n')
+
+
+def pictures():
+    s = load("services.json", {})["services"]
+    t = load("status.json", {}).get("updated_at", "")
+    nums = [(str(sum(x["ru"] != "no" for x in s)), "работают в России"), (str(len(load("free_models.json", []))), "моделей сейчас бесплатно"),
+            (str(len(load("world.json", []))), "бесплатных API в мире"), (f"{t[8:10]}.{t[5:7]} в {t[11:16]} UTC" if t else "–", "обновлено автоматически")]
+    for theme in THEMES:
+        (ROOT / "assets" / "badges" / f"stats-{theme}.svg").write_text(strip(nums, theme), encoding="utf-8")
 
 
 def build(text):
@@ -122,5 +150,6 @@ def build(text):
 if __name__ == "__main__":
     if "--offline" not in sys.argv:
         refresh()
+    pictures()
     p = ROOT / "README.md"
     p.write_text(build(p.read_text(encoding="utf-8")), encoding="utf-8")
