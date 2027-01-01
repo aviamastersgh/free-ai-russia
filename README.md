@@ -12,6 +12,7 @@
 
 <h3><a href="#-какую-нейросеть-выбрать">✨ ВЫБРАТЬ НЕЙРОСЕТЬ</a></h3>
 <h3><a href="docs/gigachat-api.md">🔑 БЕСПЛАТНЫЙ API ДЛЯ СВОЕГО БОТА</a></h3>
+<h3><a href="https://aviamastersgh.github.io/vpn-free-russia/go/ai-readme/">🚀 НУЖЕН СТАБИЛЬНЫЙ VPN ДЛЯ YOUTUBE И ЗАРУБЕЖНЫХ САЙТОВ?</a></h3>
 
 </div>
 
@@ -24,9 +25,36 @@
 ## 🧭 Навигация
 
 <p align="center">
-<a href="#-какую-нейросеть-выбрать">Что выбрать</a> &nbsp;·&nbsp; <a href="#-нейросети-без-vpn-и-иностранной-карты">Чаты без VPN</a> &nbsp;·&nbsp; <a href="#-бесплатные-api-нейросетей">Бесплатные API</a> &nbsp;·&nbsp; <a href="#-первый-запрос-на-python">Код на Python</a><br>
+<a href="#-с-чего-начать">С чего начать</a> &nbsp;·&nbsp; <a href="#-инструкции">Инструкции</a> &nbsp;·&nbsp; <a href="#-какую-нейросеть-выбрать">Что выбрать</a> &nbsp;·&nbsp; <a href="#-нейросети-без-vpn-и-иностранной-карты">Чаты без VPN</a> &nbsp;·&nbsp; <a href="#-бесплатные-api-нейросетей">Бесплатные API</a> &nbsp;·&nbsp; <a href="#-первый-запрос-на-python">Код на Python</a><br>
 <a href="#-chatgpt-claude-и-gemini-в-россии">ChatGPT, Claude, Gemini</a> &nbsp;·&nbsp; <a href="#-какие-модели-бесплатны-сейчас">Бесплатные модели</a> &nbsp;·&nbsp; <a href="#-бесплатные-llm-api-в-мире">API в мире</a> &nbsp;·&nbsp; <a href="#-faq">FAQ</a>
 </p>
+
+---
+
+## 🚀 С чего начать
+
+**Просто спросить или написать текст.** Откройте [GigaChat](https://giga.chat/) или [Алису](https://alice.yandex.ru/) и возьмите [готовый запрос](docs/prompts.md).
+
+**Сделать своего бота.** Получите [бесплатный ключ GigaChat](docs/gigachat-api.md) и скопируйте [готовый код бота](docs/telegram-bot.md).
+
+**Писать код с помощником.** Подключите нейросеть к [VS Code](docs/vs-code.md): бесплатно на своём компьютере или за рубли.
+
+**Работать без интернета.** Поставьте [LM Studio или Ollama](docs/local.md), модель останется у вас навсегда.
+
+---
+
+## 📚 Инструкции
+
+| Инструкция | Что получится |
+|---|---|
+| [GigaChat API](docs/gigachat-api.md) | Бесплатный ключ и первый ответ на Python |
+| [Telegram-бот с нейросетью](docs/telegram-bot.md) | Рабочий бот, один файл |
+| [Yandex AI Studio](docs/yandex-ai-studio.md) | Большие модели за рубли в своей программе |
+| [Нейросеть в VS Code](docs/vs-code.md) | Помощник, который правит код в проекте |
+| [Нейросеть на своём компьютере](docs/local.md) | Чат без интернета и без лимитов |
+| [Готовые запросы](docs/prompts.md) | Шаблоны для учёбы, работы и кода |
+| [ChatGPT, Claude и Gemini в России](docs/chatgpt-claude-gemini.md) | Чем рискуете и чем заменить |
+| [Словарь](docs/slovar.md) | Токен, контекст и API простыми словами |
 
 ---
 
@@ -117,8 +145,6 @@ with GigaChat(
 <a href="docs/chatgpt-claude-gemini.md"><strong>Чем рискуете и чем заменить ChatGPT и Claude</strong></a>
 </p>
 
-Нужен VPN для других сайтов? [Носок VPN, сутки без карты](https://aviamastersgh.github.io/vpn-free-russia/go/ai-readme/) (партнёрская ссылка) или [открытый список серверов](https://github.com/aviamastersgh/vpn-free-russia).
-
 ---
 
 ## 🆓 Какие модели бесплатны сейчас
@@ -206,6 +232,12 @@ with GigaChat(
 
 **Можно ли платить за ChatGPT российской картой?** Нет. Посредники берут деньги за чужой аккаунт или карту, и при блокировке вернуть их трудно.
 
+**Как сделать Telegram-бота с нейросетью?** Нужны токен от BotFather, ключ GigaChat и один файл на Python. Код целиком есть в [инструкции](docs/telegram-bot.md).
+
+**Какую нейросеть можно поставить на слабый компьютер?** На 8 ГБ памяти хватит модели на 1–4 млрд параметров: она справится с короткими текстами и переводом. [Таблица по памяти](docs/local.md).
+
+**Безопасно ли отправлять документы?** В облачный чат не вставляйте паспортные данные, пароли и чужие документы. Для них подойдёт модель на своём компьютере.
+
 ---
 
 ## ⚙️ Как это проверяется
@@ -229,4 +261,6 @@ with GigaChat(
 </p>
 <p align="center"><sub>Кнопка ★ Star – справа вверху страницы.</sub></p>
 
-<p align="center"><a href="https://aviamastersgh.github.io/free-ai-russia/">Сайт</a> &nbsp;·&nbsp; <a href="https://github.com/aviamastersgh/vpn-free-russia">Бесплатный VPN для России</a> &nbsp;·&nbsp; <a href="LICENSE">MIT</a></p>
+<p align="center"><sub>Ссылка на VPN партнёрская: проект получает процент, если вы оплатите.</sub></p>
+
+<p align="center"><a href="https://aviamastersgh.github.io/free-ai-russia/">Сайт</a> &nbsp;·&nbsp; <a href="https://github.com/aviamastersgh/awesome-free-llm-apis-ru">Бесплатные LLM API на русском</a> &nbsp;·&nbsp; <a href="https://github.com/aviamastersgh/vpn-free-russia">Бесплатный VPN для России</a> &nbsp;·&nbsp; <a href="LICENSE">MIT</a></p>
