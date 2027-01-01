@@ -2,6 +2,8 @@
 
 Коротко: официально нельзя. OpenAI, Anthropic и Google не включили Россию в списки поддерживаемых стран.
 
+### [🚀 Нужен стабильный VPN для YouTube и зарубежных сайтов?](https://aviamastersgh.github.io/vpn-free-russia/go/ai-doc/)
+
 | Сервис | Что сказано официально |
 |---|---|
 | ChatGPT | [Доступ из страны не из списка может закончиться блокировкой аккаунта](https://help.openai.com/en/articles/5347006) |
@@ -16,8 +18,6 @@
 
 Если всё же пользуетесь: храните важное у себя, не загружайте документы и не платите надолго вперёд. Как найти подходящий сервер, мы описали отдельно: [VPN для нейросетей](https://aviamastersgh.github.io/vpn-free-russia/guides/ru/chatgpt-i-nejroseti/).
 
-Нужен VPN для других сайтов? Есть [Носок VPN, сутки бесплатно](https://aviamastersgh.github.io/vpn-free-russia/go/ai-doc/) (партнёрская ссылка). От блокировки аккаунта он не защитит.
-
 ## Чем заменить
 
 | Было | Замена без VPN |
@@ -26,5 +26,7 @@
 | Claude для кода | DeepSeek или Qwen в [Yandex AI Studio](https://aistudio.yandex.ru/) и [Cloud.ru](https://cloud.ru/products/evolution-foundation-models) |
 | OpenAI API в своей программе | [GigaChat API](gigachat-api.md) или Cloud.ru: у него запросы того же формата, меняются адрес и ключ |
 | Документы с личными данными | [Нейросеть на своём компьютере](local.md) |
+
+<sub>Ссылка на VPN партнёрская. От блокировки аккаунта в ChatGPT или Claude он не защищает.</sub>
 
 <p><a href="../README.md"><strong>← Все нейросети</strong></a></p>
